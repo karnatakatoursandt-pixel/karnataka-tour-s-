@@ -406,11 +406,7 @@ We provide professional cab services for airport pickup, outstation trips, famil
 
 <h2>Contact Us</h2>
 
-<p><i class="fa-solid fa-phone"></i> +91 90082 16992</p>
 
-<p><i class="fa-solid fa-phone"></i> +91 96323 36853</p>
-
-<p><i class="fa-solid fa-envelope"></i> sanjutoursandtravels15@gmail.com</p>
 
 <p><i class="fa-solid fa-location-dot"></i> Karnataka, India</p>
 
